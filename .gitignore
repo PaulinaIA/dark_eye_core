@@ -1,0 +1,33 @@
+#Variables de entorno
+.env
+.conda/
+
+#Datos extraídos
+output/
+*.json
+
+#Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Logs de Airflow
+task_executor/airflow/logs/
+
+#Docker
+.dockerignore
+
+#IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Virtual environment
+venv/
+.venv/
