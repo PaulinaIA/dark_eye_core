@@ -1,8 +1,8 @@
-# 🔍 Dark Eye Core
+# Dark Eye Core
 
 Pipeline ETL para inteligencia de amenazas que recopila, normaliza y visualiza indicadores de compromiso (IoCs) de múltiples fuentes.
 
-## 📋 Descripción
+## Descripción
 
 Dark Eye Core extrae datos de tres fuentes de inteligencia de amenazas:
 
@@ -12,7 +12,7 @@ Dark Eye Core extrae datos de tres fuentes de inteligencia de amenazas:
 
 Los datos son normalizados, almacenados en PostgreSQL y visualizados en Grafana.
 
-## 🏗️ Arquitectura
+## Arquitectura
 
 ```
 Extract → Transform → Load → Visualize
@@ -20,7 +20,7 @@ Extract → Transform → Load → Visualize
   APIs    Normalizers  PostgreSQL  Grafana
 ```
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 dark_eye_core/
@@ -44,7 +44,7 @@ dark_eye_core/
 └── requirements.txt         # Dependencias Python
 ```
 
-## 🚀 Instalación y Uso
+## Instalación y Uso
 
 ### Prerrequisitos
 
@@ -103,7 +103,7 @@ docker compose logs -f pipeline
 - Usuario: admin
 - Password: admin (o el configurado en .env)
 
-## 🔧 Servicios
+## Servicios
 
 | Servicio | Puerto | Descripción |
 |----------|--------|-------------|
@@ -111,7 +111,7 @@ docker compose logs -f pipeline
 | Pipeline | - | ETL Python |
 | Grafana | 3000 | Visualización |
 
-## ⏰ Automatización con Airflow
+## Automatización con Airflow
 
 ```bash
 cd task_executor/airflow
@@ -121,7 +121,7 @@ docker compose up -d
 - URL Airflow: http://localhost:8080
 - DAG: `dark_eye_daily` (ejecución diaria 03:00 UTC)
 
-## 📊 Tablas en PostgreSQL
+## Tablas en PostgreSQL
 
 | Tabla | Descripción |
 |-------|-------------|
@@ -130,7 +130,7 @@ docker compose up -d
 | `otx_indicators` | Indicadores OTX |
 | `cross_indicators` | Indicadores correlacionados |
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - Python 3.11
 - Docker & Docker Compose
@@ -139,7 +139,7 @@ docker compose up -d
 - Apache Airflow
 - psycopg3
 
-## 👤 Autora
+## Autora
 
 Paulina Peralta - Máster en Ciencia de Datos, La Salle BCN
 
